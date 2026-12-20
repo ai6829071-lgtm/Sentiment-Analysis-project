@@ -46,6 +46,10 @@ Sentiment-Analysis-project/
 │   ├── sequence_config.json
 │   │
 │   └── distilbert_sentiment_model/
+├── screenshots/
+│   ├── home_page.png
+│   ├── positive_prediction.png
+│   └── negative_prediction.png
 │
 └── notebook/
     └── NLP.ipynb
