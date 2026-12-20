@@ -89,3 +89,17 @@ The project includes an interactive Streamlit interface for sentiment prediction
 ---
 
 Developed as a Python, Deep Learning, and NLP project.
+
+## Application Screenshots
+
+### Streamlit Application Interface
+
+![Streamlit Interface](screenshots/home_page.png)
+
+### Positive Sentiment Prediction
+
+![Positive Prediction](screenshots/positive_prediction.png)
+
+### Negative Sentiment Prediction
+
+![Negative Prediction](screenshots/negative_prediction.png)
