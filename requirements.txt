@@ -1,0 +1,10 @@
+
+streamlit==1.66.1
+tensorflow
+torch
+transformers
+numpy
+nltk
+emoji
+contractions
+scikit-learn
